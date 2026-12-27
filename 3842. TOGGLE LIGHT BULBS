@@ -1,0 +1,13 @@
+class Solution:
+    def toggleLightBulbs(self, bulbs: list[int]) -> list[int]:
+        b=[]
+        for i in bulbs:
+            a=i
+            c=0
+            for k in range(len(bulbs)):
+                if bulbs[k]==a:
+                    c+=1
+            if c%2!=0 and i not in b:
+                b.append(i)
+        b.sort()
+        return(b)
